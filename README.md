@@ -106,6 +106,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/dev-abhikalp/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/dev-abhikalp/leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/dev-abhikalp/leetcode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0866-rectangle-overlap](https://github.com/dev-abhikalp/leetcode/tree/master/0866-rectangle-overlap) |
 | [1501-circle-and-rectangle-overlapping](https://github.com/dev-abhikalp/leetcode/tree/master/1501-circle-and-rectangle-overlapping) |
@@ -306,4 +307,8 @@
 | ------- |
 | [1380-number-of-closed-islands](https://github.com/dev-abhikalp/leetcode/tree/master/1380-number-of-closed-islands) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/dev-abhikalp/leetcode/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/dev-abhikalp/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
