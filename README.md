@@ -101,6 +101,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/dev-abhikalp/leetcode/tree/master/0067-add-binary) |
 | [0260-single-number-iii](https://github.com/dev-abhikalp/leetcode/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/dev-abhikalp/leetcode/tree/master/3950-maximum-k-to-sort-a-permutation) |
 ## Math
@@ -110,6 +111,7 @@
 | [0258-add-digits](https://github.com/dev-abhikalp/leetcode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/dev-abhikalp/leetcode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0866-rectangle-overlap](https://github.com/dev-abhikalp/leetcode/tree/master/0866-rectangle-overlap) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/dev-abhikalp/leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1501-circle-and-rectangle-overlapping](https://github.com/dev-abhikalp/leetcode/tree/master/1501-circle-and-rectangle-overlapping) |
@@ -236,6 +238,7 @@
 | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/dev-abhikalp/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0623-add-one-row-to-tree](https://github.com/dev-abhikalp/leetcode/tree/master/0623-add-one-row-to-tree) |
+| [0672-bulb-switcher-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1188-brace-expansion-ii](https://github.com/dev-abhikalp/leetcode/tree/master/1188-brace-expansion-ii) |
 | [1380-number-of-closed-islands](https://github.com/dev-abhikalp/leetcode/tree/master/1380-number-of-closed-islands) |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/dev-abhikalp/leetcode/tree/master/1387-find-elements-in-a-contaminated-binary-tree) |
@@ -257,6 +260,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/dev-abhikalp/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0623-add-one-row-to-tree](https://github.com/dev-abhikalp/leetcode/tree/master/0623-add-one-row-to-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/dev-abhikalp/leetcode/tree/master/0652-find-duplicate-subtrees) |
+| [0672-bulb-switcher-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0904-leaf-similar-trees](https://github.com/dev-abhikalp/leetcode/tree/master/0904-leaf-similar-trees) |
 | [1207-delete-nodes-and-return-forest](https://github.com/dev-abhikalp/leetcode/tree/master/1207-delete-nodes-and-return-forest) |
 | [1380-number-of-closed-islands](https://github.com/dev-abhikalp/leetcode/tree/master/1380-number-of-closed-islands) |
