@@ -41,6 +41,7 @@
 | [4078-maximum-alternating-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4107-find-missing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/4107-find-missing-elements) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
 ## Stack
 |  |
@@ -62,6 +63,7 @@
 | [0983-validate-stack-sequences](https://github.com/dev-abhikalp/leetcode/tree/master/0983-validate-stack-sequences) |
 | [1552-build-an-array-with-stack-operations](https://github.com/dev-abhikalp/leetcode/tree/master/1552-build-an-array-with-stack-operations) |
 | [3811-reverse-degree-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/3811-reverse-degree-of-a-string) |
+| [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -167,6 +169,7 @@
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/dev-abhikalp/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4045-longest-balanced-subarray-i](https://github.com/dev-abhikalp/leetcode/tree/master/4045-longest-balanced-subarray-i) |
 | [4107-find-missing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -184,6 +187,7 @@
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/dev-abhikalp/leetcode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4107-find-missing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/4107-find-missing-elements) |
+| [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
 ## Design
 |  |
