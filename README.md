@@ -43,6 +43,7 @@
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 | [4280-count-digit-appearances](https://github.com/dev-abhikalp/leetcode/tree/master/4280-count-digit-appearances) |
 ## Stack
 |  |
@@ -130,6 +131,7 @@
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
 | [4275-traffic-signal-color](https://github.com/dev-abhikalp/leetcode/tree/master/4275-traffic-signal-color) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 | [4280-count-digit-appearances](https://github.com/dev-abhikalp/leetcode/tree/master/4280-count-digit-appearances) |
 ## Geometry
 |  |
@@ -153,6 +155,7 @@
 | [1850-minimum-length-of-string-after-deleting-similar-ends](https://github.com/dev-abhikalp/leetcode/tree/master/1850-minimum-length-of-string-after-deleting-similar-ends) |
 | [1984-maximum-distance-between-a-pair-of-values](https://github.com/dev-abhikalp/leetcode/tree/master/1984-maximum-distance-between-a-pair-of-values) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/dev-abhikalp/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Hash Table
 |  |
 | ------- |
@@ -194,6 +197,7 @@
 | [4107-find-missing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/4107-find-missing-elements) |
 | [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Design
 |  |
 | ------- |
@@ -211,6 +215,7 @@
 | [1621-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/dev-abhikalp/leetcode/tree/master/1621-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1984-maximum-distance-between-a-pair-of-values](https://github.com/dev-abhikalp/leetcode/tree/master/1984-maximum-distance-between-a-pair-of-values) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dev-abhikalp/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Matrix
 |  |
 | ------- |
@@ -223,6 +228,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/dev-abhikalp/leetcode/tree/master/0258-add-digits) |
+| [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Linked List
 |  |
 | ------- |
