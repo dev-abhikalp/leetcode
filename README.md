@@ -43,6 +43,7 @@
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
+| [4280-count-digit-appearances](https://github.com/dev-abhikalp/leetcode/tree/master/4280-count-digit-appearances) |
 ## Stack
 |  |
 | ------- |
@@ -129,6 +130,7 @@
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
 | [4275-traffic-signal-color](https://github.com/dev-abhikalp/leetcode/tree/master/4275-traffic-signal-color) |
+| [4280-count-digit-appearances](https://github.com/dev-abhikalp/leetcode/tree/master/4280-count-digit-appearances) |
 ## Geometry
 |  |
 | ------- |
