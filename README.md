@@ -64,6 +64,7 @@
 | [1552-build-an-array-with-stack-operations](https://github.com/dev-abhikalp/leetcode/tree/master/1552-build-an-array-with-stack-operations) |
 | [3811-reverse-degree-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [4212-toggle-light-bulbs](https://github.com/dev-abhikalp/leetcode/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/dev-abhikalp/leetcode/tree/master/4275-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [2496-count-days-spent-together](https://github.com/dev-abhikalp/leetcode/tree/master/2496-count-days-spent-together) |
 | [3811-reverse-degree-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/4220-minimum-operations-to-sort-a-string) |
+| [4275-traffic-signal-color](https://github.com/dev-abhikalp/leetcode/tree/master/4275-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -126,6 +128,7 @@
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/dev-abhikalp/leetcode/tree/master/4084-maximize-sum-of-squares-of-digits) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/dev-abhikalp/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
+| [4275-traffic-signal-color](https://github.com/dev-abhikalp/leetcode/tree/master/4275-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
