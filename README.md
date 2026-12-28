@@ -29,6 +29,7 @@
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/dev-abhikalp/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2144-maximum-difference-between-increasing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/2144-maximum-difference-between-increasing-elements) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dev-abhikalp/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
+| [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/dev-abhikalp/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3212-count-the-number-of-good-partitions](https://github.com/dev-abhikalp/leetcode/tree/master/3212-count-the-number-of-good-partitions) |
@@ -84,6 +85,7 @@
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dev-abhikalp/leetcode/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1850-minimum-length-of-string-after-deleting-similar-ends](https://github.com/dev-abhikalp/leetcode/tree/master/1850-minimum-length-of-string-after-deleting-similar-ends) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
 | [2496-count-days-spent-together](https://github.com/dev-abhikalp/leetcode/tree/master/2496-count-days-spent-together) |
 | [3811-reverse-degree-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/3811-reverse-degree-of-a-string) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/4220-minimum-operations-to-sort-a-string) |
@@ -247,6 +249,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
 | [4045-longest-balanced-subarray-i](https://github.com/dev-abhikalp/leetcode/tree/master/4045-longest-balanced-subarray-i) |
 | [4330-minimum-lights-to-illuminate-a-road](https://github.com/dev-abhikalp/leetcode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
