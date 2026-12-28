@@ -45,6 +45,7 @@
 | [4257-sum-of-sortable-integers](https://github.com/dev-abhikalp/leetcode/tree/master/4257-sum-of-sortable-integers) |
 | [4277-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/dev-abhikalp/leetcode/tree/master/4277-minimum-operations-to-transform-array-into-alternating-prime) |
 | [4280-count-digit-appearances](https://github.com/dev-abhikalp/leetcode/tree/master/4280-count-digit-appearances) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/dev-abhikalp/leetcode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
@@ -247,6 +248,7 @@
 |  |
 | ------- |
 | [4045-longest-balanced-subarray-i](https://github.com/dev-abhikalp/leetcode/tree/master/4045-longest-balanced-subarray-i) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/dev-abhikalp/leetcode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
