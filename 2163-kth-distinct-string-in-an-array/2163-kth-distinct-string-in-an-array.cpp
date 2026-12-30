@@ -5,15 +5,14 @@ public:
         for(string s : arr){
             mp[s]++;
         }
-        vector<string> unique;
-        for(string s : arr){
-            if(mp[s]==1){
-                unique.push_back(s);
+        int count = 0;
+        for(string s : arr) {
+            if(mp[s] == 1) {
+                count++;
+                 if(count == k) return s;
             }
         }
-        if(unique.size()<k){
-            return "";
-        }
-        return unique[k-1];
+        return "";
+
     }
 };
