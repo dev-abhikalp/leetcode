@@ -28,6 +28,7 @@
 | [1984-maximum-distance-between-a-pair-of-values](https://github.com/dev-abhikalp/leetcode/tree/master/1984-maximum-distance-between-a-pair-of-values) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/dev-abhikalp/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2144-maximum-difference-between-increasing-elements](https://github.com/dev-abhikalp/leetcode/tree/master/2144-maximum-difference-between-increasing-elements) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/dev-abhikalp/leetcode/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -85,6 +86,7 @@
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dev-abhikalp/leetcode/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1850-minimum-length-of-string-after-deleting-similar-ends](https://github.com/dev-abhikalp/leetcode/tree/master/1850-minimum-length-of-string-after-deleting-similar-ends) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
 | [2496-count-days-spent-together](https://github.com/dev-abhikalp/leetcode/tree/master/2496-count-days-spent-together) |
 | [3811-reverse-degree-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/3811-reverse-degree-of-a-string) |
@@ -173,6 +175,7 @@
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/dev-abhikalp/leetcode/tree/master/1387-find-elements-in-a-contaminated-binary-tree) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dev-abhikalp/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/dev-abhikalp/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3212-count-the-number-of-good-partitions](https://github.com/dev-abhikalp/leetcode/tree/master/3212-count-the-number-of-good-partitions) |
@@ -349,4 +352,5 @@
 |  |
 | ------- |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dev-abhikalp/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
