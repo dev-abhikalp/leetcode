@@ -362,4 +362,8 @@
 | [0387-first-unique-character-in-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dev-abhikalp/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/dev-abhikalp/leetcode/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
