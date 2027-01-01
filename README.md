@@ -20,6 +20,7 @@
 | [1256-rank-transform-of-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [1319-unique-number-of-occurrences](https://github.com/dev-abhikalp/leetcode/tree/master/1319-unique-number-of-occurrences) |
 | [1380-number-of-closed-islands](https://github.com/dev-abhikalp/leetcode/tree/master/1380-number-of-closed-islands) |
+| [1418-fair-distribution-of-cookies](https://github.com/dev-abhikalp/leetcode/tree/master/1418-fair-distribution-of-cookies) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/dev-abhikalp/leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dev-abhikalp/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/dev-abhikalp/leetcode/tree/master/1486-find-the-distance-value-between-two-arrays) |
@@ -118,6 +119,7 @@
 | [0067-add-binary](https://github.com/dev-abhikalp/leetcode/tree/master/0067-add-binary) |
 | [0260-single-number-iii](https://github.com/dev-abhikalp/leetcode/tree/master/0260-single-number-iii) |
 | [0672-bulb-switcher-ii](https://github.com/dev-abhikalp/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [1418-fair-distribution-of-cookies](https://github.com/dev-abhikalp/leetcode/tree/master/1418-fair-distribution-of-cookies) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/dev-abhikalp/leetcode/tree/master/3950-maximum-k-to-sort-a-permutation) |
 ## Math
@@ -152,6 +154,7 @@
 | [0022-generate-parentheses](https://github.com/dev-abhikalp/leetcode/tree/master/0022-generate-parentheses) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/dev-abhikalp/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/dev-abhikalp/leetcode/tree/master/0198-house-robber) |
+| [1418-fair-distribution-of-cookies](https://github.com/dev-abhikalp/leetcode/tree/master/1418-fair-distribution-of-cookies) |
 ## Two Pointers
 |  |
 | ------- |
@@ -268,6 +271,7 @@
 | [0022-generate-parentheses](https://github.com/dev-abhikalp/leetcode/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/dev-abhikalp/leetcode/tree/master/0079-word-search) |
 | [1188-brace-expansion-ii](https://github.com/dev-abhikalp/leetcode/tree/master/1188-brace-expansion-ii) |
+| [1418-fair-distribution-of-cookies](https://github.com/dev-abhikalp/leetcode/tree/master/1418-fair-distribution-of-cookies) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -366,4 +370,8 @@
 |  |
 | ------- |
 | [1916-find-center-of-star-graph](https://github.com/dev-abhikalp/leetcode/tree/master/1916-find-center-of-star-graph) |
+## Bitmask
+|  |
+| ------- |
+| [1418-fair-distribution-of-cookies](https://github.com/dev-abhikalp/leetcode/tree/master/1418-fair-distribution-of-cookies) |
 <!---LeetCode Topics End-->
