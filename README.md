@@ -89,6 +89,7 @@
 | [1188-brace-expansion-ii](https://github.com/dev-abhikalp/leetcode/tree/master/1188-brace-expansion-ii) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dev-abhikalp/leetcode/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1850-minimum-length-of-string-after-deleting-similar-ends](https://github.com/dev-abhikalp/leetcode/tree/master/1850-minimum-length-of-string-after-deleting-similar-ends) |
+| [1904-second-largest-digit-in-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2465-shifting-letters-ii](https://github.com/dev-abhikalp/leetcode/tree/master/2465-shifting-letters-ii) |
@@ -183,6 +184,7 @@
 | [1319-unique-number-of-occurrences](https://github.com/dev-abhikalp/leetcode/tree/master/1319-unique-number-of-occurrences) |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/dev-abhikalp/leetcode/tree/master/1387-find-elements-in-a-contaminated-binary-tree) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dev-abhikalp/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
+| [1904-second-largest-digit-in-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/dev-abhikalp/leetcode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/dev-abhikalp/leetcode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dev-abhikalp/leetcode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
